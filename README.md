@@ -1,68 +1,119 @@
-# 👋 Hi, I'm Warren
+# 👋 Hi, I'm Ernest
 
 ## 💻 About Me
-- 🚀 Computer programming learner
-- 🌱 Currently learning **HTML, CSS, JavaScript**
-- 🧠 Interested in web development and building real-world projects
-- 🎯 Goal: Become a full-stack developer
+
+I'm a software engineering learner focused on building real-world applications and becoming a full-stack developer.
+
+I'm currently strengthening my skills across frontend, backend, databases, APIs, Git workflows, debugging, and collaborative software development.
+
+My main goal is to keep building practical experience through projects, externship work, and consistent problem-solving.
 
 ---
 
-## 🧑‍💻 Languages I Know
-![HTML](https://img.shields.io/badge/HTML5-black?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS](https://img.shields.io/badge/CSS3-black?style=for-the-badge&logo=css3&logoColor=1572B6)
-![JavaScript](https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+## 🧑‍💻 Languages & Technologies
+
+- C++
+- JavaScript
+- TypeScript
+- HTML
+- CSS
+- React
+- GraphQL
+- Node.js
+- Prisma
+- PostgreSQL
 
 ---
 
 ## 🧰 Tools I Use
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+- Git
+- GitHub
+- VS Code
+- Docker
+- pnpm
+- Jira
+- GraphQL Playground / API Sandbox
+- Prisma ORM
+- PostgreSQL
+- React
+- Apollo Client
 
 ---
 
 ## 🚀 Currently Working On
-- 🧩 JavaScript fundamentals (functions, arrays, DOM)
-- 🌐 Building small frontend projects
-- 🧠 Improving problem-solving skills
+
+- 🏢 Contributing to Synth Tree through a software engineering externship
+- ⚙️ Building backend and frontend features with TypeScript, GraphQL, Prisma, and React
+- 🧠 Strengthening my C++ and programming fundamentals
+- 🔧 Improving debugging, testing, Git, pull requests, and code review skills
+- 🌐 Building projects that connect frontend interfaces with backend systems and databases
 
 ---
 
 ## 🏢 Synth Tree Externship Contributions
 
-During my software engineering externship with Synth Tree, I’m contributing to a team-built software platform through real Jira tickets, GitHub branches, pull requests, code reviews, testing, and collaborative development workflows.
+During my software engineering externship with Synth Tree, I'm contributing to a team-built software platform using real Jira tickets, GitHub branches, pull requests, peer reviews, testing, and collaborative development workflows.
 
-My work includes backend and frontend changes using TypeScript, GraphQL, Prisma, React, and PostgreSQL.
+My contributions include working across the frontend and backend using technologies such as TypeScript, React, GraphQL, Prisma, and PostgreSQL.
 
 ### Completed / In Review
 
-- **SYN-33 — Quiz submission and grading flow**  
-  PR: https://github.com/tripleten-externships/synth-tree/pull/94
+- **SYN-33 — Quiz Submission and Server-Side Grading**
+  - Added structured GraphQL quiz answer inputs
+  - Updated quiz submission and grading logic
+  - Added Prisma transaction handling for quiz attempts and answers
+  - Added learner progress validation
+  - Updated frontend quiz submission flow
+  - Updated GraphQL schema and generated types
 
-More contributions will be added here as I complete additional externship tickets.
+  **Pull Request:**  
+  https://github.com/tripleten-externships/synth-tree/pull/94
+
+### More Externship Work
+
+Additional Jira tickets and pull requests will be added here as I complete more contributions.
 
 ---
 
-
 ## 📂 Featured Projects
-- 🔗 Project 1 – add link here
 
+### 🌱 More Projects Coming Soon
 
-- 🔗 Project 2 – add link here
+I'm continuing to build and improve projects that demonstrate:
 
+- Full-stack development
+- Backend APIs
+- Database integration
+- C++ programming
+- React applications
+- Real-world debugging and problem solving
 
-- 🔗 Project 3 – add link here
+---
 
+## 🎯 What I'm Focused On
+
+My current focus is becoming comfortable working inside real codebases instead of only building isolated exercises.
+
+That includes learning how to:
+
+- Understand unfamiliar code
+- Trace data through an application
+- Work from technical requirements
+- Debug existing systems
+- Write and review pull requests
+- Work with APIs and databases
+- Test changes before submitting them
+- Collaborate through GitHub and Jira
+
+---
+
+## 📈 Current Goal
+
+Become a full-stack software developer who can confidently work on both frontend and backend systems and contribute effectively to a development team.
 
 ---
 
 ## ⚡ Fun Fact
-I learn by breaking things and fixing them 😄
-<!--
-**dagitgenie/dagitgenie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
-
-
--->
+I learn best by breaking things, figuring out why they broke, and fixing them. 😄
