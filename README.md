@@ -29,6 +29,22 @@
 
 ---
 
+## 🏢 Synth Tree Externship Contributions
+
+During my software engineering externship with Synth Tree, I’m contributing to a team-built software platform through real Jira tickets, GitHub branches, pull requests, code reviews, testing, and collaborative development workflows.
+
+My work includes backend and frontend changes using TypeScript, GraphQL, Prisma, React, and PostgreSQL.
+
+### Completed / In Review
+
+- **SYN-33 — Quiz submission and grading flow**  
+  PR: https://github.com/tripleten-externships/synth-tree/pull/94
+
+More contributions will be added here as I complete additional externship tickets.
+
+---
+
+
 ## 📂 Featured Projects
 - 🔗 Project 1 – add link here
 
